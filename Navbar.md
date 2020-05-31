@@ -53,7 +53,7 @@ export default App;
 ```
 
 ## Properties
-- **theme** : **[default, dark, primary, secondary, success, info, warning, danger]** theme of navbar, more about explore ui theme here.
+- **theme** : **[default, dark, primary, secondary, success, info, warning, danger]** theme of navbar, more about explore ui theme [here](https://github.com/kutukeyboard/explore-ui/wiki/Theme).
 - **shadow** : **[true, false]** to switch between using drop shadow in navbar or not, shadow color will follow theme applied in navbar.
 - **border**  : **[true, false]** to switch between using border in navbar or not, border color will follow theme applied in navbar.
 - **logo** : **[url]** showing your company logo in the navbar.
