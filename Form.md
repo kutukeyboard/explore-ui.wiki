@@ -54,15 +54,17 @@ Form already have built in simple validation [Required, Min, Max] that apply dif
 
 ### Form.Input
 Form.Input used for following data type : 
-1. Number
-2. Text
-3. Date
-4. Datetime-local
-5. Color
-6. Password
-7. Time
-8. Url
-9. Week
+1. number
+2. text
+3. date
+4. datetime-local
+5. password
+6. time
+7. week
+8. file (upload)
+9. search
+10. range (slider)
+
 #### Form.Input Properties
 - **type** : **[string]** the data type of input element.
 - **name** : **[string]** the name of the input element that will be used as identifier of form data.
