@@ -15,4 +15,4 @@ export default App;
 
 ## Properties
 - **size** : **["small", "medium", "large"]** the size of alert component.
-- **theme** : **[default, dark, primary, secondary, success, info, warning, danger]** theme of navbar, more about explore ui theme here.
+- **theme** : **[default, dark, primary, secondary, success, info, warning, danger]** theme of navbar, more about explore ui theme [here](https://github.com/kutukeyboard/explore-ui/wiki/Theme).
