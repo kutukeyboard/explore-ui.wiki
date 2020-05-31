@@ -26,4 +26,4 @@ export default App;
 
 ## Properties
 - **theme** : **[default, dark, primary, secondary, success, info, warning, danger]** theme of navbar, more about explore ui theme [here](https://github.com/kutukeyboard/explore-ui/wiki/Theme).
-- **data** : **[json]** data used to poplulate menu and sub menu in navbar.
+- **data** : **[json]** data used to poplulate carousel items.
