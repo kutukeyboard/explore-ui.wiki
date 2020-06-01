@@ -3,11 +3,16 @@ Alert is a container to show messages.
 ## Basic Usage
 
 ```
-import { Alert } from "explore-ui";
-
+import { Alert. Button } from "explore-ui";
+const [showAlert, setShowAlert] = useState()
 const App=()=>{
   return(
-    <Alert size="small" theme="primary" />
+    <div>
+      <Button onClick={()=>setShowAlert(true)}>
+        Show Alert
+      </Button>
+      {showAlert && <Alert size="small" theme="primary" onClose={()=> setShowAlert(false}/> }
+    </div>
   )
 };
 export default App;
